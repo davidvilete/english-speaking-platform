@@ -4,26 +4,27 @@
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    /* Paleta fria — Arctic / Ocean Slate */
+    --background: 210 33% 98%;
+    --foreground: 217 33% 14%;
     --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --card-foreground: 217 33% 14%;
     --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
-    --primary: 222.2 47.4% 11.2%;
+    --popover-foreground: 217 33% 14%;
+    --primary: 211 82% 38%;
     --primary-foreground: 210 40% 98%;
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
-    --destructive: 0 84.2% 60.2%;
+    --secondary: 206 45% 93%;
+    --secondary-foreground: 213 55% 24%;
+    --muted: 210 32% 94%;
+    --muted-foreground: 215 19% 42%;
+    --accent: 199 68% 92%;
+    --accent-foreground: 211 72% 25%;
+    --destructive: 352 72% 48%;
     --destructive-foreground: 210 40% 98%;
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
-    --radius: 0.5rem;
+    --border: 210 28% 87%;
+    --input: 210 26% 84%;
+    --ring: 205 84% 46%;
+    --radius: 0.625rem;
   }
 
   * {
@@ -32,5 +33,10 @@
 
   body {
     @apply bg-background text-foreground antialiased;
+    background-image: radial-gradient(
+      ellipse 80% 50% at 50% -10%,
+      hsl(204 85% 92% / 0.55),
+      transparent 70%
+    );
   }
 }

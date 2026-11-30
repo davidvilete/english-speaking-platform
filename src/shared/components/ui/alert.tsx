@@ -7,8 +7,8 @@ const alertVariants = cva("relative w-full rounded-lg border p-4 text-sm", {
     variant: {
       default: "bg-background text-foreground",
       destructive: "border-destructive/50 bg-destructive/10 text-destructive",
-      success: "border-emerald-300 bg-emerald-50 text-emerald-900",
-      warning: "border-amber-300 bg-amber-50 text-amber-900",
+      success: "border-teal-300 bg-teal-50/90 text-teal-950",
+      warning: "border-sky-300 bg-sky-50/90 text-sky-950",
     },
   },
   defaultVariants: {

@@ -44,7 +44,7 @@ export function AppHeader({ fullName, role, timezone }: AppHeaderProps) {
   const navItems = NAV_BY_ROLE[role];
 
   return (
-    <header className="border-b bg-background">
+    <header className="sticky top-0 z-30 border-b border-border/80 bg-white/85 backdrop-blur-md">
       <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6">
         <div className="flex flex-wrap items-center gap-4">
           <div className="flex items-center gap-2.5">
@@ -56,8 +56,9 @@ export function AppHeader({ fullName, role, timezone }: AppHeaderProps) {
                     ? "/teacher"
                     : "/admin"
               }
-              className="text-base font-semibold tracking-tight"
+              className="flex items-center gap-2 text-base font-bold tracking-tight text-primary"
             >
+              <span className="inline-block h-2.5 w-2.5 rounded-full bg-sky-500" />
               Output 1v2
             </Link>
             <Badge variant="secondary">{ROLE_LABELS[role]}</Badge>
